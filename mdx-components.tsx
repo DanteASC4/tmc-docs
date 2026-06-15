@@ -7,6 +7,13 @@ import Link from './components/link';
 import { LiveChart } from './components/livechart';
 import { SideBySide } from './components/sidebyside';
 import { StaticChart } from './components/staticchart';
+import {
+  BarChart,
+  BarChartStacked,
+  DonutChart,
+  LineChart,
+  PieChart,
+} from '@jgmc/react';
 
 const generator = createGenerator();
 
@@ -22,5 +29,10 @@ export function getMDXComponents(components?: MDXComponents): MDXComponents {
     LiveChart: (props) => <LiveChart {...props} />,
     SideBySide: (props) => <SideBySide {...props} />,
     StaticChart: (props) => <StaticChart {...props} />,
+    BarChart: (props) => <BarChart {...props} />,
+    BarChartStacked: (props) => <BarChartStacked {...props} />,
+    LineChart: (props) => <LineChart {...props} />,
+    PieChart: (props) => <PieChart {...props} />,
+    DonutChart: (props) => <DonutChart {...props} />,
   };
 }

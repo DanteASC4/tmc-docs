@@ -38,6 +38,22 @@ export function LiveChart({ initialCode }: { initialCode: string }) {
   background: #000000;
 }`;
 
+  // const html = `<!DOCTYPE html>
+  // <html lang="en">
+  // <head>
+  //   <link rel="stylesheet" src="style.css" />
+  // </head>
+  // <body>
+  //   <div id="app"></div>
+  // </body>
+  // </html>`
+  const html = `
+<style>
+${css}
+</style>
+<div id="app"></div>
+`;
+
   return (
     <div ref={containerRef} style={{ minHeight: '400px' }} className="my-6">
       {hasScrolledIntoView ? (
@@ -46,13 +62,13 @@ export function LiveChart({ initialCode }: { initialCode: string }) {
           theme="dark"
           customSetup={{
             dependencies: {
-              '@jgmc/vanilla': '^0.5.0',
+              '@jgmc/vanilla': '^0.5.2',
             },
           }}
           files={{
             '/index.ts': initialCode,
-            '/index.css': css,
-            '/index.html': `<div id="app"></div>`,
+            '/style.css': css,
+            '/index.html': html,
           }}
           options={{
             showLineNumbers: true,

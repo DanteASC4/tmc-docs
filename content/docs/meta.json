@@ -9,8 +9,9 @@
     "roadmap",
     "changelog",
     "---Usage---",
-    "...",
-    "(charts-api)",
-    "(examples)"
+    "charts-api",
+    "guides",
+    "vanilla-examples",
+    "react-examples"
   ]
 }

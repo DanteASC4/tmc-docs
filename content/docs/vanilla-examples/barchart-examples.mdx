@@ -393,5 +393,7 @@ Regardless, here's a table & visual guide for all placement options!
 import { barchart } from "@jgmc/vanilla";
 
 const svgString = barchart({ data: [10, 50, 30] });
-document.getElementById("app").innerHTML = svgString;
+document.addEventListener('DOMContentLoaded', () => {
+  document.getElementById("app").innerHTML = svgString;
+});
 `} />
