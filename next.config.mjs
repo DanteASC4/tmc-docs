@@ -7,8 +7,8 @@ const config = {
   reactStrictMode: true,
   output: 'export',
   images: { unoptimized: true },
-  basePath: '/jgmc',
-  assetPrefix: '/jgmc/',
+  basePath: '',
+  assetPrefix: '',
   serverExternalPackages: ['typescript', 'twoslash']
 };
 
