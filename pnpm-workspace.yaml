@@ -1,22 +1,13 @@
 allowBuilds:
   es5-ext: true
-  esbuild: true
   sharp: true
   unrs-resolver: true
 minimumReleaseAgeExclude:
-  - '@jgmc/core@0.5.2'
-  - '@jgmc/react@0.5.2'
-  - '@jgmc/vanilla@0.5.2'
-  - '@types/node@25.9.3'
-  - fumadocs-core@16.10.0
-  - fumadocs-mdx@15.0.12
-  - fumadocs-ui@16.10.0
   - '@jgmc/core@0.5.3'
   - '@jgmc/react@0.5.3'
   - '@jgmc/vanilla@0.5.3'
 onlyBuiltDependencies:
   - '@tailwindcss/oxide'
   - es5-ext
-  - esbuild
   - sharp
   - unrs-resolver
