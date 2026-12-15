@@ -12,6 +12,7 @@
     "charts-api",
     "guides",
     "vanilla-examples",
-    "react-examples"
+    "react-examples",
+    "svelte-examples"
   ]
 }

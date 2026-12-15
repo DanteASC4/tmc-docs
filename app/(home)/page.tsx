@@ -9,7 +9,7 @@ import { StaticChart } from '@/components/staticchart';
 export const metadata = {
   title: 'JGMC - Straightforward Lightweight Charts at the Speed of Data',
   description:
-    'JGMC is a lightweight, zero-dependency SVG chart library for vanilla JS and React. One import, one line, one chart — rendered as a plain string so it works anywhere: client, server, or edge.',
+    'JGMC is a lightweight, zero-dependency SVG chart library for vanilla JS, React, and Svelte. One import, one line, one chart - rendered as a plain string so it works anywhere: client, server, or edge.',
 };
 
 const REPO_URL = 'https://github.com/DanteASC4/jgmc';
@@ -44,6 +44,16 @@ export function Stats() {
   );
 }`;
 
+const SVELTE_INSTALL = 'npm install @jgmc/svelte';
+const SVELTE_USAGE = `<script lang="ts">
+  import { BarChart } from '@jgmc/svelte';
+</script>
+
+<BarChart
+  data={[50, 100, 30, 80, 60]}
+  labels={['Mon', 'Tue', 'Wed', 'Thu', 'Fri']}
+/>`;
+
 export default function HomePage() {
   return (
     <main className="flex flex-1 flex-col items-center px-4 py-16">
@@ -58,9 +68,9 @@ export default function HomePage() {
           .
         </h1>
         <p className="mt-4 max-w-2xl text-lg text-fd-muted-foreground">
-          A lightweight, zero-dependency SVG chart library for vanilla JS and
-          React. One import, one line, one chart — rendered as a plain string,
-          so it works anywhere: client, server, static, or edge.
+          A lightweight, zero-dependency SVG chart library for vanilla JS,
+          React, and Svelte. One import, one line, one chart - rendered as a
+          plain string, so it works anywhere: client, server, static, or edge.
         </p>
 
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
@@ -102,14 +112,16 @@ export default function HomePage() {
         />
       </section>
 
-      {/* Vanilla or React */}
+      {/* Vanilla, React, or Svelte */}
       <section className="mt-20 w-full max-w-5xl">
-        <h2 className="text-center text-2xl font-bold">Vanilla, or React.</h2>
+        <h2 className="text-center text-2xl font-bold">
+          Vanilla, React, or Svelte.
+        </h2>
         <p className="mx-auto mt-2 mb-8 max-w-xl text-center text-fd-muted-foreground">
-          Same chart, your stack. Pass your data, get a chart — no config
+          Same chart, your stack. Pass your data, get a chart - no config
           objects three screens long. More frameworks on the way.
         </p>
-        <Tabs items={['Vanilla', 'React']}>
+        <Tabs items={['Vanilla', 'React', 'Svelte']}>
           <Tab value="Vanilla">
             <div className="grid items-center gap-6 md:grid-cols-2">
               <div className="flex flex-col gap-3">
@@ -130,6 +142,20 @@ export default function HomePage() {
               <div className="flex flex-col gap-3">
                 <Code code={REACT_INSTALL} lang="bash" />
                 <Code code={REACT_USAGE} lang="tsx" />
+              </div>
+              <div className="flex justify-center overflow-x-auto rounded-md bg-black p-4 [&_svg]:rounded-md [&_svg]:border [&_svg]:border-gray-700">
+                <BarChart
+                  data={[50, 100, 30, 80, 60]}
+                  labels={['Mon', 'Tue', 'Wed', 'Thu', 'Fri']}
+                />
+              </div>
+            </div>
+          </Tab>
+          <Tab value="Svelte">
+            <div className="grid items-center gap-6 md:grid-cols-2">
+              <div className="flex flex-col gap-3">
+                <Code code={SVELTE_INSTALL} lang="bash" />
+                <Code code={SVELTE_USAGE} lang="svelte" />
               </div>
               <div className="flex justify-center overflow-x-auto rounded-md bg-black p-4 [&_svg]:rounded-md [&_svg]:border [&_svg]:border-gray-700">
                 <BarChart

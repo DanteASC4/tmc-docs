@@ -6,7 +6,7 @@ import { createFileSystemTypesCache } from 'fumadocs-twoslash/cache-fs';
 export default defineConfig({
   mdxOptions: {
     rehypeCodeOptions: {
-      langs: ['ts', 'tsx', 'js', 'jsx'],
+      langs: ['ts', 'tsx', 'js', 'jsx', 'svelte'],
       themes: {
         light: 'github-light',
         dark: 'github-dark',

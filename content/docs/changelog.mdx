@@ -3,6 +3,33 @@ title: Changelog
 description: What's new?
 ---
 
+# 0.5.5
+
+<span className="text-green-400 font-bold">New</span>
+
+- `@jgmc/svelte`
+  - Svelte 5 native distribution released (`BarChart`, `BarChartStacked`, `PieChart`, `DonutChart`, `LineChart`, and exported option types)
+
+<span className="text-blue-400 font-bold">Fixes</span>
+
+- `@jgmc/core`
+  - Removed invalid `deg` unit from `formatGradientDirection` (`gradientTransform` now outputs valid unitless SVG `rotate(angle,0.5,0.5)` values)
+- `@jgmc/vanilla`
+  - Added `fill="none"` to `linechart` paths so lines no longer inherit fills
+  - Wired up individual gradient strokes and continuous gradient masking paths on `linechart`
+  - Fixed multi-line `linechart` labels, image labels, and data labels only rendering on the last line
+  - Fixed `linechart` endpoint image label vertical centering and bounds clamping
+- `@jgmc/react`
+  - Fixed multi-line `LineChart` labels, image labels, and data labels only rendering on the last line
+  - Fixed `LineChart` endpoint image label vertical centering and bounds clamping
+
+# 0.5.4
+
+<span className="text-green-400 font-bold">New</span>
+
+- `@jgmc/svelte`
+  - Svelte distribution released!
+
 # 0.5.3
 
 <span className="text-blue-400 font-bold">Fixes</span>

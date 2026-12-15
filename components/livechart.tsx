@@ -62,7 +62,7 @@ ${css}
           theme="dark"
           customSetup={{
             dependencies: {
-              '@jgmc/vanilla': '^0.5.2',
+              '@jgmc/vanilla': '^0.5.4',
             },
           }}
           files={{

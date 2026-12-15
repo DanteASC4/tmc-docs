@@ -6,15 +6,15 @@
     "build": "next build",
     "dev": "next dev --turbo",
     "start": "next start",
-    "format": "deno run -A npm:@biomejs/biome format --write",
-    "lint": "deno run -A npm:@biomejs/biome lint --write",
-    "check": "deno run -A npm:@biomejs/biome check --write"
+    "format": "pnpm run biome format --write",
+    "lint": "pnpm run biome lint --write",
+    "check": "pnpm run biome check --write"
   },
   "dependencies": {
     "@codesandbox/sandpack-react": "^2.20.0",
-    "@jgmc/core": "^0.5.3",
-    "@jgmc/react": "^0.5.3",
-    "@jgmc/vanilla": "^0.5.3",
+    "@jgmc/core": "^0.5.4",
+    "@jgmc/react": "^0.5.4",
+    "@jgmc/vanilla": "^0.5.4",
     "fumadocs-core": "16.20.5",
     "fumadocs-mdx": "16.1.2",
     "fumadocs-twoslash": "^4.0.6",

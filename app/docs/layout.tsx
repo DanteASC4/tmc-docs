@@ -9,7 +9,8 @@ export default function Layout({ children }: { children: ReactNode }) {
       tree={source.getPageTree()}
       tabs={[
         { title: 'React Charts', url: '/docs/react-examples' },
-        { title: 'Vanilla Charts', url: '/docs/vanilla-examples' }
+        { title: 'Vanilla Charts', url: '/docs/vanilla-examples' },
+        { title: 'Svelte Charts', url: '/docs/svelte-examples' }
       ]}
       {...baseOptions}>
       {children}

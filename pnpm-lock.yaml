@@ -12,14 +12,14 @@ importers:
         specifier: ^2.20.0
         version: 2.20.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@jgmc/core':
-        specifier: ^0.5.3
-        version: 0.5.3
+        specifier: ^0.5.4
+        version: 0.5.4
       '@jgmc/react':
-        specifier: ^0.5.3
-        version: 0.5.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^0.5.4
+        version: 0.5.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@jgmc/vanilla':
-        specifier: ^0.5.3
-        version: 0.5.3
+        specifier: ^0.5.4
+        version: 0.5.4
       fumadocs-core:
         specifier: 16.20.5
         version: 16.20.5(@mdx-js/mdx@3.1.1)(@types/estree-jsx@1.0.5)(@types/hast@3.0.5)(@types/mdast@4.0.4)(@types/react@19.3.3)(next@16.5.1(@babel/core@7.29.19)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
@@ -576,17 +576,17 @@ packages:
   '@isaacs/nonrecursive-glob-match@1.1.0':
     resolution: {integrity: sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==}
 
-  '@jgmc/core@0.5.3':
-    resolution: {integrity: sha512-9h37qtgCp3mFCNEI8uL4wX+N8nwaG4vaQwJzJeVASsvloxr86+PNsUGfJvN7Ex8wPp2Fob4Kq3jcI561jJ+gdA==}
+  '@jgmc/core@0.5.4':
+    resolution: {integrity: sha512-BEAn7PaK5zzIL/n9b9/16PD4IQkyNXTBlLurazElpImUDXF1M3yn/W034YN/NQyaPF8ARe5y4fdSpIlKxlYOWQ==}
 
-  '@jgmc/react@0.5.3':
-    resolution: {integrity: sha512-t/GCZKU8hU2kLlzj0Im9QS+7+siPP9OhHEwaMk2OpS7fWoyIJ+kEw4ApeP8Em0VoSTnMBaxg8K31asPEIZaysA==}
+  '@jgmc/react@0.5.4':
+    resolution: {integrity: sha512-2UY+ZN3SMP5Tf03BjSqlKosXN5XESI8oXlbsPrKAATzZH+wsKCdZBo5fQ7GlfmjcrcbozFnKtdLQ84R7sUpYlA==}
     peerDependencies:
       react: ^19.0.0
       react-dom: ^19.0.0
 
-  '@jgmc/vanilla@0.5.3':
-    resolution: {integrity: sha512-mQsU19j0pm3WHLfbYO769FRiRxDuQfiJ6a+OEZxxbkGiEVdjpebGnun1GNRn0WkShhhU3AnywMIHr3hbbZK+xw==}
+  '@jgmc/vanilla@0.5.4':
+    resolution: {integrity: sha512-QQWt51h5akRHd9+tTBfM1fYTt9+uKIF69ru3BpriBpdpTf5P7/KW3SooVIjpIH4TWt2V2Fnf2nOgMrlv26RPlw==}
 
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
@@ -4238,17 +4238,17 @@ snapshots:
 
   '@isaacs/nonrecursive-glob-match@1.1.0': {}
 
-  '@jgmc/core@0.5.3': {}
+  '@jgmc/core@0.5.4': {}
 
-  '@jgmc/react@0.5.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@jgmc/react@0.5.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@jgmc/core': 0.5.3
+      '@jgmc/core': 0.5.4
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@jgmc/vanilla@0.5.3':
+  '@jgmc/vanilla@0.5.4':
     dependencies:
-      '@jgmc/core': 0.5.3
+      '@jgmc/core': 0.5.4
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:

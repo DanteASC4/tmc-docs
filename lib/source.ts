@@ -13,7 +13,7 @@ export const docs = defineDocs({
   },
 });
 
-const actualCustomIcons = ['react_dark', 'TSJSCombined'];
+const actualCustomIcons = ['react_dark', 'TSJSCombined', 'svelte'];
 
 // See https://fumadocs.vercel.app/docs/headless/source-api for more info
 export const source = loader({

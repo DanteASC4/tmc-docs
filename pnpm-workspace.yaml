@@ -3,9 +3,9 @@ allowBuilds:
   sharp: true
   unrs-resolver: true
 minimumReleaseAgeExclude:
-  - '@jgmc/core@0.5.3'
-  - '@jgmc/react@0.5.3'
-  - '@jgmc/vanilla@0.5.3'
+  - '@jgmc/core@0.5.4'
+  - '@jgmc/react@0.5.4'
+  - '@jgmc/vanilla@0.5.4'
 onlyBuiltDependencies:
   - '@tailwindcss/oxide'
   - es5-ext
