@@ -3,12 +3,29 @@ title: Changelog
 description: What's new?
 ---
 
-# 0.5.5
+# 0.5.6
 
 <span className="text-green-400 font-bold">New</span>
 
-- `@jgmc/svelte`
-  - Svelte 5 native distribution released (`BarChart`, `BarChartStacked`, `PieChart`, `DonutChart`, `LineChart`, and exported option types)
+- `@jgmc/*`
+  - Added optional `id` and `class` (`className` in React) on the root `<svg>` across all charts, with a consistent default `jgmc-svg` class
+  - Added custom `dataLabels` formatter function support `(value, index, sum) => string` across all charts
+  - Added line chart area fill support (`fillColors`, `area` shorthand, and individual/continuous `areaGradientColors` linear gradients) with the `.jgmc-area` class
+- `@jgmc/core`
+  - Added `mergeClassNames`, `buildAreaPath`, `DataLabelFormatter`, `DataLabelOption`, and `classNames.areaEle`
+- `@jgmc/react`
+  - Added `DonutChartProps`, `LineChartProps`, `PieChartProps`, and `UseReactClassName<T>` helper type
+
+<span className="text-blue-400 font-bold">Fixes</span>
+
+- `@jgmc/*`
+  - Removed unused Deno runtime shims from npm builds and upgraded `@deno/dnt` to `0.44.0`
+- `@jgmc/core`
+  - Fixed npm build emitting nested `package` metadata instead of top-level `license`, `repository`, `bugs`, `keywords`, and `sideEffects`
+- `@jgmc/react`
+  - Fixed relative `@jgmc/core` type import in `types.ts` that caused duplicated `core/` type output and nested `./esm/react/mod.js` entrypoints in the npm build
+
+# 0.5.5
 
 <span className="text-blue-400 font-bold">Fixes</span>
 
@@ -28,7 +45,7 @@ description: What's new?
 <span className="text-green-400 font-bold">New</span>
 
 - `@jgmc/svelte`
-  - Svelte distribution released!
+  - Svelte 5 native distribution released (`BarChart`, `BarChartStacked`, `PieChart`, `DonutChart`, `LineChart`, and exported option types)
 
 # 0.5.3
 

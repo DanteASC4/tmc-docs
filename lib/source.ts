@@ -1,5 +1,5 @@
 import { customIcon } from '@/components/customicon';
-import { loader } from 'fumadocs-core/source';
+import { loader, llms } from 'fumadocs-core/source';
 import { pageSchema, metaSchema } from 'fumadocs-core/source/schema';
 import { defineDocs } from 'fumadocs-mdx/macro';
 
@@ -13,7 +13,7 @@ export const docs = defineDocs({
   },
 });
 
-const actualCustomIcons = ['react_dark', 'TSJSCombined', 'svelte'];
+const actualCustomIcons = ['react_dark', 'TSJScombined', 'svelte'];
 
 // See https://fumadocs.vercel.app/docs/headless/source-api for more info
 export const source = loader({
@@ -23,4 +23,12 @@ export const source = loader({
   icon: (icon) => {
     if (icon && actualCustomIcons.includes(icon)) return customIcon(icon);
   },
+});
+
+export const docsLlms = llms(source, {
+  renderPage: async (page) => `# ${page.data.title} (${page.url})
+
+${await page.data.getText('processed')}`,
+  // link to the files under `/llms.mdx`
+  renderUrl: (item) => (/^\/.*\.(md|txt)$/.test(item.url) ? `/llms.mdx${item.url}` : item.url),
 });

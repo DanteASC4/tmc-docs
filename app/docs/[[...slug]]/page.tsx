@@ -5,6 +5,8 @@ import {
   DocsDescription,
   DocsPage,
   DocsTitle,
+  MarkdownCopyButton,
+  ViewOptionsPopover,
 } from 'fumadocs-ui/layouts/docs/page';
 import { createRelativeLink } from 'fumadocs-ui/mdx';
 import { notFound } from 'next/navigation';
@@ -17,6 +19,8 @@ export default async function Page(props: {
   if (!page) notFound();
 
   const { body: MDXContent, toc } = await page.data.load();
+  const markdownUrl = `/llms.mdx${page.url}.md`;
+  const githubUrl = `https://github.com/DanteASC4/tmc-docs/blob/main/content/docs/${encodeURI(page.path)}`;
 
   return (
     <DocsPage
@@ -27,6 +31,10 @@ export default async function Page(props: {
       }}>
       <DocsTitle>{page.data.title}</DocsTitle>
       <DocsDescription>{page.data.description}</DocsDescription>
+      <div className="flex flex-row gap-2 items-center border-b pt-2 pb-6">
+        <MarkdownCopyButton markdownUrl={markdownUrl} />
+        <ViewOptionsPopover markdownUrl={markdownUrl} githubUrl={githubUrl} />
+      </div>
       <DocsBody>
         <MDXContent
           components={getMDXComponents({

@@ -64,5 +64,13 @@ export const baseOptions: BaseLayoutProps = {
     ),
   },
   // see https://fumadocs.dev/docs/ui/navigation/links
-  links: [],
+  links: [
+    {
+      type: 'main',
+      text: 'llms.txt',
+      url: '/llms.txt',
+      external: true,
+      on: 'menu',
+    },
+  ],
 };
